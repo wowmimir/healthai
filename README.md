@@ -24,11 +24,6 @@
 - Create the new account and go to Keys and create a new key
 - Choose json and store the saved as **healthai-key.json** file under **keys/** directory (naming should be exact)
 
-## Font for Bengali Translation
-
-- Go to https://fonts.google.com and download the Noto Sans Bengali Library
-- save the **NotoSansBengali-Regular.ttf** under **fonts/** directory (naming should be exact)
-
 ## Playwright for PDFs
 
 - This project uses playwright with chromium for local high quality pdf generation 

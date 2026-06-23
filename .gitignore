@@ -34,3 +34,6 @@ Thumbs.db
 
 # Local installers or large one-off binaries
 *.msi
+
+
+analyse/
