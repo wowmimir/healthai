@@ -6,8 +6,6 @@ from pypdf import PdfReader, PdfWriter
 import re
 import json
 from datetime import datetime
-import urllib.request
-import urllib.error
 
 PDF_PATH = "data/reportnew.pdf"
 OUT_DIR = Path("outputs")
@@ -1503,14 +1501,14 @@ if __name__ == "__main__":
     })
     # ... existing saves ...
     # Save final outputs
-    (OUT_DIR / "final.json").write_text(
+    (OUT_DIR / "report.json").write_text(
         json.dumps(result["final_json"], indent=2, ensure_ascii=False),
         encoding="utf-8"
     )
-    (OUT_DIR / "summary.md").write_text(result["final_md"], encoding="utf-8")
+    (OUT_DIR / "report.md").write_text(result["final_md"], encoding="utf-8")
     print(f"\n=== OUTPUTS SAVED ===")
-    print(f"  final.json: {OUT_DIR / 'final.json'}")
-    print(f"  summary.md: {OUT_DIR / 'summary.md'}")
+    print(f"  report.json: {OUT_DIR / 'report.json'}")
+    print(f"  report.md: {OUT_DIR / 'report.md'}")
 
 
 

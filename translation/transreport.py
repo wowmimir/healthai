@@ -14,7 +14,7 @@ from datetime import datetime
 # CONFIGURATION
 # =========================================================
 
-INPUT_JSON = "outputs/final.json"
+INPUT_JSON = "outputs/report.json"
 OUTPUT_MD = "outputs/report_translated.md"
 
 GOOGLE_CREDS = "keys/healthai-key.json"  # Update with your path
